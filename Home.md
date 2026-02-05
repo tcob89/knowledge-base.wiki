@@ -1,3 +1,4 @@
 ## Windows 10/11
 * [Instalacja .NET Framework 3.5 w trybie offline](https://github.com/tcobus89/knowledge-base/wiki/Instalacja-.NET-Framework-3.5-w-trybie-offline)
 * [Naprawa uszkodzonych plików w systemie Windows 10](https://github.com/tcobus89/knowledge-base/wiki/Naprawa-uszkodzonych-plik%C3%B3w-w-systemie-Windows-10)
+* [Przygotowanie obrazu instalacyjnego systemu Windows za pomocą narzędzia Sysprep](https://github.com/tcob89/knowledge-base/wiki/Przygotowanie-obrazu-instalacyjnego-systemu-Windows-za-pomoc%C4%85-narz%C4%99dzia-Sysprep)
