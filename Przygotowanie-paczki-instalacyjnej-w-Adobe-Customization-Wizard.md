@@ -10,7 +10,7 @@
 Teraz dokonujemy istotnych dla nas modyfikacji w instalatorze Adobe Readera w panelu Adobe Customization Wizard:
 Uwaga: aby było łatwiej dokonywać niektórych modyfikacji w instalatorze przy pomocy przeciągania kluczy rejestru należy wcześniej zainstalować na komputerze Adobe Readera lub już zainstalowanego skonfigurować wedle naszych wymagań. W ten sposób funkcje, które chcemy ująć w nowym instalatorze domyślnie a nie są dostępne z pól czy checkboxów Adobe Customization Wizard można włączyć właśnie poprzez wykorzystanie i „przeciąganie” obecnych wartości klucza rejestru.
 
-o dokonaniu wszystkich modyfikacji zapisujemy paczkę poprzez **"File > Save Package"** a następnie wybieramy Transform > Generate Transform i nadpisujemy plik **AcroRead.mst**
+Po dokonaniu wszystkich modyfikacji zapisujemy paczkę poprzez **"File > Save Package"** a następnie wybieramy Transform > Generate Transform i nadpisujemy plik **AcroRead.mst**
 
 Przygotowaną przez nas paczę instalacyjną uruchamiamy za pomocą pliku **setup.exe**
 
