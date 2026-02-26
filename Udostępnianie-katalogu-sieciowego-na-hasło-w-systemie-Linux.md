@@ -15,13 +15,21 @@ Przejść do konfiguracji pliku smb.conf:
 Dodać informacje o udostępnionych zasobie jak poniżej:
 
 `[nazwa_katalogu]`
+
 `path = /sciezka/do/katalogu`
+
 `valid users = użytkownik`
+
 `read only = no`
+
 `guest ok = no`
+
 `browsable = yes`
+
 `public = no`
+
 `writable = yes`
+
 `directory mode = 0777`
 
 Dodać wyżej w/w użytkownika do usługi SAMBA:
