@@ -18,3 +18,5 @@
 * [Podstawowe polecenia Linux](https://github.com/tcob89/knowledge-base/wiki/Podstawowe-polecenia-Linux)
 * [Prosty serwer HTTP](https://github.com/tcob89/knowledge-base/wiki/Prosty-serwer-HTTP)
 * [Udostępnianie katalogu sieciowego na hasło w systemie Linux](https://github.com/tcob89/knowledge-base/wiki/Udost%C4%99pnianie-katalogu-sieciowego-na-has%C5%82o-w-systemie-Linux)
+* [Weryfikacja uszkodzonych dysków i sektorów w systemie Linux](https://github.com/tcob89/knowledge-base/wiki/Weryfikacja-uszkodzonych-dysk%C3%B3w-i-sektor%C3%B3w-w-systemie-Linux)
+* [Zerowanie dysku lub partycji w systemie Linux](https://github.com/tcob89/knowledge-base/wiki/Zerowanie-dysku-lub-partycji-w-systemie-Linux)
