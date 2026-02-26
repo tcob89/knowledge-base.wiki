@@ -24,3 +24,4 @@
 
 ## Inne
 * [Bezpieczne kasowanie danych](https://github.com/tcob89/knowledge-base/wiki/Bezpieczne-kasowanie-danych)
+* [Sprawdzenie wersji bitowej klienta Oracle](https://github.com/tcob89/knowledge-base/wiki/Sprawdzenie-wersji-bitowej-klienta-Oracle)
