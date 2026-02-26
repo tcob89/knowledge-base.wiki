@@ -23,3 +23,4 @@
 * [Zdalne wylogowanie użytkownika z systemu Linux](https://github.com/tcob89/knowledge-base/wiki/Zdalne-wylogowanie-u%C5%BCytkownika-z-systemu-Linux)
 
 ## Inne
+[Bezpieczne kasowanie danych](https://github.com/tcob89/knowledge-base/wiki/Bezpieczne-kasowanie-danych)
