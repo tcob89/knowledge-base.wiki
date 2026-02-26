@@ -16,3 +16,5 @@
 
 ## Linux
 * [Podstawowe polecenia Linux](https://github.com/tcob89/knowledge-base/wiki/Podstawowe-polecenia-Linux)
+* [Prosty serwer HTTP](https://github.com/tcob89/knowledge-base/wiki/Prosty-serwer-HTTP)
+* [Udostępnianie katalogu sieciowego na hasło w systemie Linux](https://github.com/tcob89/knowledge-base/wiki/Udost%C4%99pnianie-katalogu-sieciowego-na-has%C5%82o-w-systemie-Linux)
