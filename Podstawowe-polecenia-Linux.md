@@ -39,8 +39,10 @@ Poniżej lista najbardziej podstawowych poleceń wykorzystywanych na co dzień p
 * apt-get autoremove – kasuje z systemu niewykorzystywane biblioteki i paczki zależne, które nie są już wykorzystywane (np. po odinstalowaniu w/w programu „przeglądarka”)
 
 6. Zarządzanie prawami dostępu
+
 Prawa dostępu: r – read (odczyt), w – write (zapis), x – execute (wykonanie)
 Grupy użytkowników: u – user (właściciel), g – group (grupa), o – other (inni)
+
 * chmod +r plik – nadanie prawa do odczytu pliku
 * chmod +w plik – nadanie prawa do modyfikacji pliku
 * chmod +x plik – nadanie prawa do wykonania pliku
