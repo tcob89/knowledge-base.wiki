@@ -21,3 +21,5 @@
 * [Weryfikacja uszkodzonych dysków i sektorów w systemie Linux](https://github.com/tcob89/knowledge-base/wiki/Weryfikacja-uszkodzonych-dysk%C3%B3w-i-sektor%C3%B3w-w-systemie-Linux)
 * [Zerowanie dysku lub partycji w systemie Linux](https://github.com/tcob89/knowledge-base/wiki/Zerowanie-dysku-lub-partycji-w-systemie-Linux)
 * [Zdalne wylogowanie użytkownika z systemu Linux](https://github.com/tcob89/knowledge-base/wiki/Zdalne-wylogowanie-u%C5%BCytkownika-z-systemu-Linux)
+
+## Inne
