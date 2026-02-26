@@ -5,4 +5,6 @@
 * [Przygotowanie paczki instalacyjnej w Adobe Customization Wizard](https://github.com/tcob89/knowledge-base/wiki/Przygotowanie-paczki-instalacyjnej-w-Adobe-Customization-Wizard)
 
 ## PowerShell
-[Instalacja RSAT w trybie Offline](https://github.com/tcob89/knowledge-base/wiki/Instalacja-RSAT-w-trybie-Offline)
+* [Instalacja RSAT w trybie Offline](https://github.com/tcob89/knowledge-base/wiki/Instalacja-RSAT-w-trybie-Offline)
+* [Odblokowanie konta Active Directory za pomocą PowerShell](https://github.com/tcob89/knowledge-base/wiki/Odblokowanie-konta-Active-Directory-za-pomoc%C4%85-PowerShell)
+* [Weryfikacja sum kontrolnych w PowerShell](https://github.com/tcob89/knowledge-base/wiki/Weryfikacja-sum-kontrolnych-w-PowerShell)
