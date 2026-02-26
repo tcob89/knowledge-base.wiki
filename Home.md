@@ -3,3 +3,6 @@
 * [Naprawa uszkodzonych plików w systemie Windows 10](https://github.com/tcobus89/knowledge-base/wiki/Naprawa-uszkodzonych-plik%C3%B3w-w-systemie-Windows-10)
 * [Przygotowanie obrazu instalacyjnego systemu Windows za pomocą narzędzia Sysprep](https://github.com/tcob89/knowledge-base/wiki/Przygotowanie-obrazu-instalacyjnego-systemu-Windows-za-pomoc%C4%85-narz%C4%99dzia-Sysprep)
 * [Przygotowanie paczki instalacyjnej w Adobe Customization Wizard](https://github.com/tcob89/knowledge-base/wiki/Przygotowanie-paczki-instalacyjnej-w-Adobe-Customization-Wizard)
+
+## PowerShell
+[Instalacja RSAT w trybie Offline](https://github.com/tcob89/knowledge-base/wiki/Instalacja-RSAT-w-trybie-Offline)
