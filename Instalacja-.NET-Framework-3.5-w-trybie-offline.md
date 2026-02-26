@@ -7,5 +7,5 @@ gdzie d:\sources\sxs to ścieżka naszego obrazu instalacyjnego.
 
 Przydatne linki:
 
-* [https://docs.microsoft.com/pl-pl/windows-hardware/manufacture/desktop/deploy-net-framework-35-by-using-deployment-image-servicing-and-management–dism](https://docs.microsoft.com/pl-pl/windows-hardware/manufacture/desktop/deploy-net-framework-35-by-using-deployment-image-servicing-and-management--dism)
+* https://docs.microsoft.com/pl-pl/windows-hardware/manufacture/desktop/deploy-net-framework-35-by-using-deployment-image-servicing-and-management–dism
 * https://winaero.com/offline-install-of-net-framework-3-5-in-windows-10-using-dism/
