@@ -41,6 +41,7 @@ Poniżej lista najbardziej podstawowych poleceń wykorzystywanych na co dzień p
 6. Zarządzanie prawami dostępu
 
 Prawa dostępu: r – read (odczyt), w – write (zapis), x – execute (wykonanie)
+
 Grupy użytkowników: u – user (właściciel), g – group (grupa), o – other (inni)
 
 * chmod +r plik – nadanie prawa do odczytu pliku
