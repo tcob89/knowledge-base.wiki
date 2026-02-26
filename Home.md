@@ -9,3 +9,4 @@
 * [Odblokowanie konta Active Directory za pomocą PowerShell](https://github.com/tcob89/knowledge-base/wiki/Odblokowanie-konta-Active-Directory-za-pomoc%C4%85-PowerShell)
 * [Weryfikacja sum kontrolnych w PowerShell](https://github.com/tcob89/knowledge-base/wiki/Weryfikacja-sum-kontrolnych-w-PowerShell)
 * [Wyszukanie stacji roboczej w drzewie Active Directory za pomocą PowerShell](https://github.com/tcob89/knowledge-base/wiki/Wyszukanie-stacji-roboczej-w-drzewie-Active-Directory-za-pomoc%C4%85-PowerShell)
+* [Wyświetlanie kart sieciowych w PowerShell](https://github.com/tcob89/knowledge-base/wiki/Wy%C5%9Bwietlanie-kart-sieciowych-w-PowerShell)
