@@ -10,3 +10,6 @@
 * [Weryfikacja sum kontrolnych w PowerShell](https://github.com/tcob89/knowledge-base/wiki/Weryfikacja-sum-kontrolnych-w-PowerShell)
 * [Wyszukanie stacji roboczej w drzewie Active Directory za pomocą PowerShell](https://github.com/tcob89/knowledge-base/wiki/Wyszukanie-stacji-roboczej-w-drzewie-Active-Directory-za-pomoc%C4%85-PowerShell)
 * [Wyświetlanie kart sieciowych w PowerShell](https://github.com/tcob89/knowledge-base/wiki/Wy%C5%9Bwietlanie-kart-sieciowych-w-PowerShell)
+* [Wyświetlanie listy drukarek w PowerShell](https://github.com/tcob89/knowledge-base/wiki/Wy%C5%9Bwietlanie-listy-drukarek-w-PowerShell)
+* [Zarządzanie wpisami i kluczami rejestru w PowerShell](https://github.com/tcob89/knowledge-base/wiki/Zarz%C4%85dzanie-wpisami-i-kluczami-rejestru-w-PowerShell)
+* [Zdalne usunięcie profilu użytkownika za pomocą PowerShell](https://github.com/tcob89/knowledge-base/wiki/Zdalne-usuni%C4%99cie-profilu-u%C5%BCytkownika-za-pomoc%C4%85-PowerShell)
