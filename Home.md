@@ -23,5 +23,6 @@
 * [Zdalne wylogowanie użytkownika z systemu Linux](https://github.com/tcob89/knowledge-base/wiki/Zdalne-wylogowanie-u%C5%BCytkownika-z-systemu-Linux)
 
 ## Inne
+* [Zerowanie dysku za pomocą narzędzia DiskPart](https://github.com/tcob89/knowledge-base/wiki/Zerowanie-dysku-za-pomoc%C4%85-narz%C4%99dzia-DiskPart)
 * [Bezpieczne kasowanie danych](https://github.com/tcob89/knowledge-base/wiki/Bezpieczne-kasowanie-danych)
 * [Sprawdzenie wersji bitowej klienta Oracle](https://github.com/tcob89/knowledge-base/wiki/Sprawdzenie-wersji-bitowej-klienta-Oracle)
